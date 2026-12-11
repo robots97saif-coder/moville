@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moville.org/sitemap.xml
